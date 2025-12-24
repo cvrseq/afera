@@ -1,0 +1,40 @@
+12/24/2025-13:56:10.352174  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:40887 -> 12.13.14.3:445
+12/24/2025-13:56:10.553257  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:49588 -> 12.13.14.3:445
+12/24/2025-13:56:10.654127  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:33542 -> 12.13.14.3:445
+12/24/2025-13:56:10.787228  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:54009 -> 12.13.14.3:445
+12/24/2025-13:56:10.882145  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:33819 -> 12.13.14.3:445
+12/24/2025-13:56:10.961133  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:33391 -> 12.13.14.3:445
+12/24/2025-13:56:11.091267  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:51052 -> 12.13.14.3:445
+12/24/2025-13:56:11.372843  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:45152 -> 12.13.14.3:445
+12/24/2025-13:56:11.491840  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:43259 -> 12.13.14.3:445
+12/24/2025-13:56:11.588139  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:49704 -> 12.13.14.3:445
+12/24/2025-13:56:11.675152  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:51308 -> 12.13.14.3:445
+12/24/2025-13:56:11.774019  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:33854 -> 12.13.14.3:445
+12/24/2025-13:56:12.018756  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:39154 -> 12.13.14.3:445
+12/24/2025-13:56:12.116214  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:38880 -> 12.13.14.3:445
+12/24/2025-13:56:12.355824  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:32121 -> 12.13.14.3:445
+12/24/2025-13:56:12.468639  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:32358 -> 12.13.14.3:445
+12/24/2025-13:56:12.618647  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:55912 -> 12.13.14.3:445
+12/24/2025-13:56:12.832021  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:49676 -> 12.13.14.3:445
+12/24/2025-13:56:13.052916  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:49890 -> 12.13.14.3:445
+12/24/2025-13:56:13.313280  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:54201 -> 12.13.14.3:445
+12/24/2025-13:56:13.579284  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:51403 -> 12.13.14.3:445
+12/24/2025-13:56:13.788270  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:39855 -> 12.13.14.3:445
+12/24/2025-13:56:13.874111  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:44827 -> 12.13.14.3:445
+12/24/2025-13:56:14.019725  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:52654 -> 12.13.14.3:445
+12/24/2025-13:56:14.311399  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:41929 -> 12.13.14.3:445
+12/24/2025-13:56:14.391680  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:52976 -> 12.13.14.3:445
+12/24/2025-13:56:14.476127  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:52474 -> 12.13.14.3:445
+12/24/2025-13:56:14.741276  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:56317 -> 12.13.14.3:445
+12/24/2025-13:56:14.897804  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:40357 -> 12.13.14.3:445
+12/24/2025-13:56:15.121182  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:53946 -> 12.13.14.3:445
+12/24/2025-13:56:15.416817  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:42704 -> 12.13.14.3:445
+12/24/2025-13:56:15.606778  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:41532 -> 12.13.14.3:445
+12/24/2025-13:56:15.841696  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:36829 -> 12.13.14.3:445
+12/24/2025-13:56:16.053879  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:46022 -> 12.13.14.3:445
+12/24/2025-13:56:16.333524  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:52671 -> 12.13.14.3:445
+12/24/2025-13:56:16.558171  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:39675 -> 12.13.14.3:445
+12/24/2025-13:56:16.716764  [**] [1:2010000:2] ET POLICY SMB2 NTLM SSP Authentication Request [**] [Classification: Misc activity] [Priority: 3] {TCP} 12.13.14.2:56657 -> 12.13.14.3:445
+12/24/2025-13:56:16.861388  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:41210 -> 12.13.14.3:445
+12/24/2025-13:56:16.919629  [**] [1:2025641:4] ET POLICY SMB2 NT Create AndX Request [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 12.13.14.2:46869 -> 12.13.14.3:445
+12/24/2025-13:56:17.016836  [**] [1:2001569:14] ET SCAN Potential SMB2 Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 12.13.14.2:48917 -> 12.13.14.3:445
